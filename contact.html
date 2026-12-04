@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact | Doris Shao</title>
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar md:navbar-expand bg-1 fg-2">
+      <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">Doris Shao</a>
+
+        <div class="d-flex align-items-center gap-2">
+          <button
+            type="button"
+            id="themeBtn"
+            class="btn-subtle theme-secondary"
+            aria-pressed="false">
+            Dark mode
+          </button>
+
+          <span>Saved: <span id="savedCount">0</span></span>
+
+          <button
+            class="btn-icon navbar-toggler"
+            type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <dialog
+          class="drawer drawer-end"
+          tabindex="-1"
+          id="navbarMenu"
+          aria-labelledby="navbarMenuLabel">
+
+          <div class="drawer-header">
+            <h2 class="drawer-title" id="navbarMenuLabel">Menu</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="drawer"
+              aria-label="Close">
+            </button>
+          </div>
+
+          <div class="drawer-body">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="detail.html">Case Study</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="contact.html">
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+
+        </dialog>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section class="hero-section my-5 p-4">
+      <p class="label">Get in touch</p>
+      <h1>Contact me</h1>
+      <p class="lead">
+        Have a question about my photography? Send me a message.
+      </p>
+    </section>
+
+    <section class="mb-5">
+      <h2>Send a message</h2>
+
+      <form id="contactForm" novalidate>
+
+        <div class="row g-4">
+
+          <div class="col-12 md:col-6">
+            <div class="form-field mb-3">
+              <label for="firstName" class="form-label">First name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="firstName"
+                required
+                aria-describedby="firstNameFeedback">
+              <div id="firstNameFeedback" class="invalid-feedback"></div>
+            </div>
+          </div>
+
+          <div class="col-12 md:col-6">
+            <div class="form-field mb-3">
+              <label for="lastName" class="form-label">Last name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="lastName"
+                required
+                aria-describedby="lastNameFeedback">
+              <div id="lastNameFeedback" class="invalid-feedback"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="form-field mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            required
+            aria-describedby="emailFeedback">
+          <div id="emailFeedback" class="invalid-feedback"></div>
+        </div>
+
+        <div class="form-field mb-3">
+          <label for="topic" class="form-label">Topic</label>
+          <select
+            class="form-select"
+            id="topic"
+            required
+            aria-describedby="topicFeedback">
+            <option value="">Choose a topic</option>
+            <option value="photography">Photography</option>
+            <option value="project">Koreatown project</option>
+            <option value="other">Other</option>
+          </select>
+          <div id="topicFeedback" class="invalid-feedback"></div>
+        </div>
+
+        <div class="form-field mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea
+            class="form-control"
+            id="message"
+            rows="5"
+            maxlength="500"
+            required
+            aria-describedby="messageCount messageFeedback"></textarea>
+          <p id="messageCount" class="form-text">0 / 500 characters</p>
+          <div id="messageFeedback" class="invalid-feedback"></div>
+        </div>
+
+        <div class="form-field mb-3">
+          <input
+            type="checkbox"
+            id="consent"
+            class="check"
+            required
+            aria-describedby="consentFeedback">
+          <label for="consent">I agree to be contacted.</label>
+          <div id="consentFeedback" class="invalid-feedback"></div>
+        </div>
+
+        <button type="submit" class="btn-solid theme-primary">Send</button>
+
+      </form>
+
+      <div id="confirmBox" class="d-none mt-4" role="status"></div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Doris Shao</p>
+    <p>Photography Portfolio</p>
+  </footer>
+
+</body>
+</html>
