@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>A Walk Through Koreatown | Doris Shao</title>
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar md:navbar-expand bg-1 fg-2">
+      <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">Doris Shao</a>
+
+        <div class="d-flex align-items-center gap-2">
+          <button
+            type="button"
+            id="themeBtn"
+            class="btn-subtle theme-secondary"
+            aria-pressed="false">
+            Dark mode
+          </button>
+
+          <span>Saved: <span id="savedCount">0</span></span>
+
+          <button
+            class="btn-icon navbar-toggler"
+            type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <dialog
+          class="drawer drawer-end"
+          tabindex="-1"
+          id="navbarMenu"
+          aria-labelledby="navbarMenuLabel">
+
+          <div class="drawer-header">
+            <h2 class="drawer-title" id="navbarMenuLabel">Menu</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="drawer"
+              aria-label="Close">
+            </button>
+          </div>
+
+          <div class="drawer-body">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="detail.html">
+                  Case Study
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
+
+        </dialog>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section class="hero-section my-5 p-4">
+      <p class="label">Photography Case Study</p>
+      <h1>A Walk Through Koreatown</h1>
+      <p class="lead">
+        Six photographs recording the scenery and everyday surroundings
+        of Koreatown in Toronto.
+      </p>
+    </section>
+
+    <div class="row g-4">
+
+      <article class="col-12 md:col-8">
+
+        <section class="mb-5">
+          <h2>About the project</h2>
+          <p>
+            This documentary photography project records my visit to
+            Koreatown in Toronto. Through six photographs, I wanted to show
+            the area's scenery and everyday surroundings.
+          </p>
+        </section>
+
+        <section class="mb-5">
+          <h2>My approach</h2>
+          <p>
+            My goal was to observe and record the neighbourhood as I
+            experienced it. I photographed what I noticed along the way,
+            then selected six images to present together.
+          </p>
+        </section>
+
+        <section class="mb-5">
+          <h2>Photo series</h2>
+
+          <div class="row g-4">
+
+            <div class="col-12 md:col-6">
+              <img
+                src="assets/ktown-01.jpeg"
+                class="img-fluid"
+                alt="Storefronts with Korean barbecue and karaoke signs">
+              <p>Koreatown 01</p>
+            </div>
+
+            <div class="col-12 md:col-6">
+              <img
+                src="assets/ktown-02.jpeg"
+                class="img-fluid"
+                alt="A person cooking pancakes on a griddle">
+              <p>Koreatown 02</p>
+            </div>
+
+            <div class="col-12 md:col-6">
+              <img
+                src="assets/ktown-03.jpeg"
+                class="img-fluid"
+                alt="Rows of colourful socks displayed in a store">
+              <p>Koreatown 03</p>
+            </div>
+
+            <div class="col-12 md:col-6">
+              <img
+                src="assets/ktown-04.jpeg"
+                class="img-fluid"
+                alt="Green character plush toys displayed in a store">
+              <p>Koreatown 04</p>
+            </div>
+
+            <div class="col-12 md:col-6">
+              <img
+                src="assets/ktown-05.jpeg"
+                class="img-fluid"
+                alt="Sidewalk and storefronts along a street in Koreatown">
+              <p>Koreatown 05</p>
+            </div>
+
+            <div class="col-12 md:col-6">
+              <img
+                src="assets/ktown-06.jpeg"
+                class="img-fluid"
+                alt="A person cutting meat on a tabletop grill">
+              <p>Koreatown 06</p>
+            </div>
+
+          </div>
+        </section>
+
+        <section class="mb-5">
+          <h2>Reflection</h2>
+
+          <p>
+            This project encouraged me to pay closer attention to my surroundings.
+          </p>
+
+          <p id="moreText" hidden>
+            Together, the six photographs form a simple visual record of my walk
+            through Koreatown.
+          </p>
+
+          <button
+            type="button"
+            id="readMoreBtn"
+            class="btn-subtle theme-secondary"
+            aria-expanded="false"
+            aria-controls="moreText">
+            Read more
+          </button>
+        </section>
+
+        <section class="mb-5">
+          <h2>Frequently asked questions</h2>
+
+          <div class="accordion">
+
+            <details class="accordion-item" name="project-faq">
+              <summary class="accordion-header">
+                What is this project about?
+              </summary>
+
+              <div class="accordion-body">
+                <p>
+                  It is a documentary photography series about my walk
+                  through Koreatown.
+                </p>
+              </div>
+            </details>
+
+            <details class="accordion-item" name="project-faq">
+              <summary class="accordion-header">
+                Where were the photographs taken?
+              </summary>
+
+              <div class="accordion-body">
+                <p>They were taken in Koreatown, Toronto.</p>
+              </div>
+            </details>
+
+          </div>
+        </section>
+
+      </article>
+
+      <aside class="col-12 md:col-4">
+        <div class="project-info p-4">
+          <h2>Project details</h2>
+
+          <div class="info-grid">
+
+            <div>
+              <h3>Date</h3>
+              <p>2026</p>
+            </div>
+
+            <div>
+              <h3>Category</h3>
+              <p>Documentary</p>
+            </div>
+
+            <div>
+              <h3>Location</h3>
+              <p>Koreatown, Toronto</p>
+            </div>
+
+            <div>
+              <h3>My role</h3>
+              <p>Photographer</p>
+            </div>
+
+          </div>
+        </div>
+      </aside>
+
+    </div>
+
+    <section id="portrait" class="my-5">
+      <h2>Portrait</h2>
+
+      <p>
+        A portrait project focused on the person in front of the camera.
+      </p>
+
+      <img
+        src="assets/portrait.jpeg"
+        class="img-fluid"
+        alt="Close-up portrait of a woman with blonde hair">
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Doris Shao</p>
+    <p>Photography Portfolio</p>
+  </footer>
+
+</body>
+</html>
