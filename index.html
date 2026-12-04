@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Doris Shao | Photography Portfolio</title>
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar md:navbar-expand bg-1 fg-2">
+      <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">Doris Shao</a>
+
+        <div class="d-flex align-items-center gap-2">
+          <button
+            type="button"
+            id="themeBtn"
+            class="btn-subtle theme-secondary"
+            aria-pressed="false">
+            Dark mode
+          </button>
+
+          <span>Saved: <span id="savedCount">0</span></span>
+
+          <button
+            class="btn-icon navbar-toggler"
+            type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <dialog
+          class="drawer drawer-end"
+          tabindex="-1"
+          id="navbarMenu"
+          aria-labelledby="navbarMenuLabel">
+
+          <div class="drawer-header">
+            <h2 class="drawer-title" id="navbarMenuLabel">Menu</h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="drawer"
+              aria-label="Close">
+            </button>
+          </div>
+
+          <div class="drawer-body">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">
+                  Home
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="detail.html">Case Study</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
+
+        </dialog>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section class="hero-section my-5 p-4">
+      <p class="label">Photography Portfolio</p>
+      <h1>Portraits and places.</h1>
+      <p class="lead">
+        A selection of my portrait and documentary photography.
+      </p>
+      <a class="btn-solid theme-primary" href="detail.html">
+        View documentary
+      </a>
+    </section>
+
+    <section class="my-5" aria-labelledby="workHeading">
+
+      <h2 id="workHeading">Selected Work</h2>
+      <p>Explore my photographs of people and places.</p>
+
+      <div class="my-4">
+        <label for="searchBox" class="form-label">Search photographs</label>
+        <input
+          type="search"
+          id="searchBox"
+          class="form-control"
+          placeholder="Type to search">
+      </div>
+
+      <div class="d-flex flex-wrap gap-2 mb-3" id="filters">
+        <button
+          type="button"
+          class="btn-solid theme-primary filter-btn is-active"
+          data-category="All"
+          aria-pressed="true">
+          All
+        </button>
+
+        <button
+          type="button"
+          class="btn-solid theme-primary filter-btn"
+          data-category="Portrait"
+          aria-pressed="false">
+          Portrait
+        </button>
+
+        <button
+          type="button"
+          class="btn-solid theme-primary filter-btn"
+          data-category="Documentary"
+          aria-pressed="false">
+          Documentary
+        </button>
+      </div>
+
+      <p id="count" role="status" aria-live="polite"></p>
+
+      <div class="row g-4" id="photoList"></div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Doris Shao</p>
+    <p>Photography Portfolio</p>
+  </footer>
+
+</body>
+</html>
